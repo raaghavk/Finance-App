@@ -34,6 +34,46 @@ function showVoiceTestTools() {
   return false;
 }
 
+function b64ToArrayBuffer(b64) {
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out.buffer;
+}
+
+function clipFetchUrls(clip) {
+  const rel = (clip && clip.file) || '';
+  const urls = [];
+  if (rel) {
+    if (/\.wav$/i.test(rel)) {
+      urls.push(rel.replace(/\.wav$/i, '.bin'));
+      urls.push(rel + '.bin');
+    }
+    urls.push(rel);
+  }
+  return urls.map((u) => {
+    try { return new URL(u, document.baseURI).href; } catch (e) { return u; }
+  });
+}
+
+async function loadClipBytes(clip) {
+  if (clip && clip.wavBase64) return b64ToArrayBuffer(clip.wavBase64);
+  let lastErr = null;
+  const urls = clipFetchUrls(clip);
+  for (let i = 0; i < urls.length; i++) {
+    try {
+      const res = await fetch(urls[i]);
+      const buf = await res.arrayBuffer();
+      // Capacitor serves .wav as a non-HTTP media response: status 0, but the body is still there.
+      if (buf && buf.byteLength > 44) return buf;
+      lastErr = new Error('Could not load test clip (' + (res.status || 0) + ')');
+    } catch (err) {
+      lastErr = err;
+    }
+  }
+  throw lastErr || new Error('Could not load test clip');
+}
+
 function formatProgress(p) {
   if (!p) return '';
   const pack = p.pack === 'hi' ? 'Hindi' : p.pack === 'en' ? 'English' : p.pack === 'vad' ? 'VAD' : (p.pack || 'model');
@@ -141,6 +181,7 @@ function VoiceDraftCard({ result, locale, store, onChange, onConfirm, onEdit }) 
       {onConfirm && (
         <button
           type="button"
+          aria-label={typeof t === 'function' ? t(loc, 'voiceConfirm') : 'Confirm & save'}
           onClick={onConfirm}
           disabled={!(Number(result.amount) > 0)}
           style={{
@@ -198,6 +239,14 @@ function VoiceEntryScreen({ onClose, onManual, onDraft, onSave, locale, store })
       if (typeof TinyASREngine !== 'undefined' && TinyASREngine.stopMic) TinyASREngine.stopMic();
     };
   }, []);
+
+  React.useEffect(() => {
+    if (!result) return;
+    const el = document.querySelector('[aria-label="Confirm & save"], [aria-label="पुष्टि कर सहेजें"]');
+    if (el && typeof el.scrollIntoView === 'function') {
+      setTimeout(() => el.scrollIntoView({ block: 'center', behavior: 'smooth' }), 80);
+    }
+  }, [result]);
 
   const applyTranscript = (payload) => {
     const parsed = typeof withParsedVoice === 'function' ? withParsedVoice(payload) : payload;
@@ -316,9 +365,7 @@ function VoiceEntryScreen({ onClose, onManual, onDraft, onSave, locale, store })
     setResult(null);
     setPhase('sending');
     try {
-      const res = await fetch(clip.file);
-      if (!res.ok) throw new Error('Could not load test clip');
-      const buf = await res.arrayBuffer();
+      const buf = await loadClipBytes(clip);
       if (tinyOk) {
         await runOnDevice(buf, clip.lang);
         return;
@@ -467,6 +514,7 @@ function VoiceEntryScreen({ onClose, onManual, onDraft, onSave, locale, store })
               key={clip.id}
               type="button"
               data-voice-clip={clip.id}
+              aria-label={'Test clip: ' + clip.label}
               disabled={phase === 'sending'}
               onClick={() => feedClip(clip)}
               style={{

@@ -76,6 +76,21 @@ if (!index.includes('capacitor-bridge.js')) {
   throw new Error('www/index.html must load lib/capacitor-bridge.js');
 }
 
+// Capacitor WKWebView serves .wav as a non-HTTP media response (fetch status 0).
+// Copy clips as .bin (octet-stream, HTTP 200) and embed base64 in clips.json.
+const voiceDir = path.join(dest, 'assets', 'voice');
+const clipsPath = path.join(voiceDir, 'clips.json');
+if (fs.existsSync(clipsPath)) {
+  const clips = JSON.parse(fs.readFileSync(clipsPath, 'utf8'));
+  clips.forEach((clip) => {
+    const wavPath = path.join(dest, clip.file);
+    if (!fs.existsSync(wavPath)) return;
+    fs.copyFileSync(wavPath, wavPath.replace(/\.wav$/i, '.bin'));
+    clip.wavBase64 = fs.readFileSync(wavPath).toString('base64');
+  });
+  fs.writeFileSync(clipsPath, JSON.stringify(clips));
+}
+
 const bundled = wanted.filter((n) => fs.existsSync(path.join(modelDest, n)));
 console.log('prepared Capacitor webDir:', dest, bundled.length ? ('asr packs: ' + bundled.join(', ')) : '(asr packs download at runtime)');
 module.exports = { dest, FILES, DIRS };

@@ -144,6 +144,8 @@ The Simulator app transcribes expense dictation **on the device** with [Telegram
 - WASM runtime is vendored (`vendor/tinyasr/tinyasr.wasm`, ~0.9 MB)
 - Language packs (~32 MB gzipped Hindi `hi-mr-ur.tzf.gz` and English `en-ru-uk.tzf.gz`) download from Hugging Face on first mic/clip use and cache in Cache Storage
 - iOS Simulator often has no usable mic: Voice shows **Simulator test clips** (English / Hindi / Hinglish 16 kHz WAV) plus a type-in parser
+- Capacitor serves `.wav` as a non-HTTP media response (`fetch` status 0). `prepare-www` also copies clips as `.bin` and embeds base64 so WKWebView can inject them
+- Language packs can be placed in `vendor/tinyasr/models/` (gitignored) so the Simulator build does not download ~32 MB on first use
 - TinyASR needs WKWebView WASM SIMD (iOS **16.4+**). This project’s Simulator SDK is far newer; iOS 15 devices fall back to type-in / Sarvam
 
 ## Android (scaffold only)

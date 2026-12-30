@@ -38,5 +38,9 @@ assert.match(engine, /huggingface\.co\/TelegramMessenger\/TinyASR/);
 assert.match(engine, /hi-mr-ur\.tzf\.gz/);
 assert.match(engine, /en-ru-uk\.tzf\.gz/);
 assert.match(engine, /CACHE_NAME/);
+assert.match(engine, /huggingface\\.co\/i\.test/);
+const voice = fs.readFileSync(path.join(root, 'components/VoiceScan.jsx'), 'utf8');
+assert.match(voice, /loadClipBytes/);
+assert.match(voice, /wavBase64/);
 
 console.log('ok — tinyasr wasm, license, wav clips, engine urls');
