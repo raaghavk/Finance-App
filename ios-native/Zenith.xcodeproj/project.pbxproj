@@ -1,0 +1,721 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07C97924247BDDEE714436AD /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9DD615D1C7CDA8A7921A8E6 /* Formatters.swift */; };
+		0E9BAA44BC29DF1A7E26184B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC65B08CE29BB209BCBF0626 /* SettingsView.swift */; };
+		12EBFCD91321E6ECD035C61A /* en-diesel-cash.wav in Resources */ = {isa = PBXBuildFile; fileRef = 04A2F663EF16CC65F1B7203C /* en-diesel-cash.wav */; };
+		2595F86D79BE8A4556CB6FA8 /* ManualEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 053B7A7942FD8AEE9913A2BF /* ManualEntryView.swift */; };
+		2B2D324258CE6E60A27FABA5 /* ZenithApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADC8024AA8B7FBC8CB96DCA7 /* ZenithApp.swift */; };
+		2E3618A9BA5D6DB959BCB66E /* WidgetBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DF025D4BF25ECBF35A53FC3 /* WidgetBridge.swift */; };
+		317707032C5F333595A80EF5 /* hi-paanch-sau.wav in Resources */ = {isa = PBXBuildFile; fileRef = 77E35D0837097F474BB2D987 /* hi-paanch-sau.wav */; };
+		3C98B07F0824299BEFEB9EA1 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDC04E1C42EFBA209208D467 /* Models.swift */; };
+		3D9AF9C6BC81911C4764188F /* SettlementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D009A467189E482E119237 /* SettlementTests.swift */; };
+		57684C9C1F6E8B558C920EEE /* VoiceSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A92EDC941FD2231424ECD51 /* VoiceSheet.swift */; };
+		59BDE6C7216CEA630EC1DCBF /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8552798E6AF8B779108453D /* RootView.swift */; };
+		5F40E4E3333CE47D33223395 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 47C03EEA0E3AE79EAE6F404B /* Assets.xcassets */; };
+		656F4D24C3F6F97123E9E896 /* Settlement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27CA0DBC5E5757EE64416AEA /* Settlement.swift */; };
+		729DFB43E6CD4250DE9D8129 /* RecapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA10C82B4C064DC2A133D7A /* RecapView.swift */; };
+		7F1431D6617C367A48D123A2 /* LeftThisMonthWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD7F977FC78A9768A574AC0 /* LeftThisMonthWidget.swift */; };
+		898081F1549BDAB2B9D49310 /* DraftCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3EF833AEA12A739B936902B /* DraftCardView.swift */; };
+		96304010976508182C32C25C /* ZenithWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 583B9D65776EAC1B7264249E /* ZenithWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9E096D228B8F0311D38F8F34 /* hinglish-diesel.wav in Resources */ = {isa = PBXBuildFile; fileRef = E4B5690CBBC72651F223AEEC /* hinglish-diesel.wav */; };
+		9F19CED5C05818A220AA68FC /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 642027D5FA636396701394C1 /* HomeView.swift */; };
+		A84C6A31A0D5EAEE0867863D /* TripViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51973FD0C30FB37B3A024A7 /* TripViews.swift */; };
+		AAFDCD27D8BED6544F734CFD /* SyncAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DC4600F407D93A7257364E1 /* SyncAdapter.swift */; };
+		AD6D7A999DD9657B216E91DA /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B479FBBC95D17A7BC5FBD29C /* OnboardingView.swift */; };
+		BB66B1FC37A9BF1ECAD5247E /* SpeechEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 605C5F72F408D965FB42D3DB /* SpeechEngine.swift */; };
+		BC36CA9C52CB8148D1833708 /* LedgerMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0468761078CD028495CAE850 /* LedgerMath.swift */; };
+		C4077D2106F620EFF15338A2 /* Currency.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F92F1BEEAB644D202085578 /* Currency.swift */; };
+		C71E65F6AD79F16D52C2FBC2 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F09FBFB606308C982C51ECCC /* Theme.swift */; };
+		C9EAE24E105BA377FD987852 /* CurrencyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3FF2B23D3E7326BE506AF82 /* CurrencyTests.swift */; };
+		D2120AADD0E88B1AFAE14234 /* LedgerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89F26273ACE3320F00855F3E /* LedgerView.swift */; };
+		D4CBD42E1F9FFB4FF5087F15 /* clips.json in Resources */ = {isa = PBXBuildFile; fileRef = FD7CCEEB1F733ACCC27FEC31 /* clips.json */; };
+		D88B874E2E519AEB5E3DD02D /* WidgetBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DF025D4BF25ECBF35A53FC3 /* WidgetBridge.swift */; };
+		E190986133C12F6443155EA0 /* ExpenseParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37DD966AFCA48A1438F16004 /* ExpenseParserTests.swift */; };
+		EE32B29B3214EA2F56969E94 /* ExpenseParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 967DB7B4A167C733DF5E6D79 /* ExpenseParser.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8A3D1C8A0D5D00AFB70A5FD5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 315114D9A2FF386DD930019F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 95BDCC334A579D0EAC9FB039;
+			remoteInfo = Zenith;
+		};
+		A7BE7351F47FA2FBA8EEA1B3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 315114D9A2FF386DD930019F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7C65A330E8A960C1EF53E78B;
+			remoteInfo = ZenithWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4CA26FD127C2D69337DA8119 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				96304010976508182C32C25C /* ZenithWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0468761078CD028495CAE850 /* LedgerMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerMath.swift; sourceTree = "<group>"; };
+		04A2F663EF16CC65F1B7203C /* en-diesel-cash.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "en-diesel-cash.wav"; sourceTree = "<group>"; };
+		053B7A7942FD8AEE9913A2BF /* ManualEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualEntryView.swift; sourceTree = "<group>"; };
+		0986FB7870340FF3E2993917 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		16D5BB635F5EB6AE99F4331C /* ZenithTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ZenithTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		27CA0DBC5E5757EE64416AEA /* Settlement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settlement.swift; sourceTree = "<group>"; };
+		37DD966AFCA48A1438F16004 /* ExpenseParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseParserTests.swift; sourceTree = "<group>"; };
+		39D009A467189E482E119237 /* SettlementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettlementTests.swift; sourceTree = "<group>"; };
+		3AD7F977FC78A9768A574AC0 /* LeftThisMonthWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeftThisMonthWidget.swift; sourceTree = "<group>"; };
+		442D81CC67F7BEC92EA98E90 /* Zenith.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Zenith.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		47C03EEA0E3AE79EAE6F404B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		583B9D65776EAC1B7264249E /* ZenithWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ZenithWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5EA10C82B4C064DC2A133D7A /* RecapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecapView.swift; sourceTree = "<group>"; };
+		605C5F72F408D965FB42D3DB /* SpeechEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechEngine.swift; sourceTree = "<group>"; };
+		642027D5FA636396701394C1 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		6DF025D4BF25ECBF35A53FC3 /* WidgetBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetBridge.swift; sourceTree = "<group>"; };
+		77E35D0837097F474BB2D987 /* hi-paanch-sau.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "hi-paanch-sau.wav"; sourceTree = "<group>"; };
+		7A92EDC941FD2231424ECD51 /* VoiceSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceSheet.swift; sourceTree = "<group>"; };
+		89F26273ACE3320F00855F3E /* LedgerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerView.swift; sourceTree = "<group>"; };
+		8DC4600F407D93A7257364E1 /* SyncAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncAdapter.swift; sourceTree = "<group>"; };
+		967DB7B4A167C733DF5E6D79 /* ExpenseParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseParser.swift; sourceTree = "<group>"; };
+		9B89BFF7266BBCE743D99536 /* ZenithWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ZenithWidget.entitlements; sourceTree = "<group>"; };
+		9F92F1BEEAB644D202085578 /* Currency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Currency.swift; sourceTree = "<group>"; };
+		A503C8D755B3FE4C32F61B81 /* Zenith.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Zenith.entitlements; sourceTree = "<group>"; };
+		ADC8024AA8B7FBC8CB96DCA7 /* ZenithApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZenithApp.swift; sourceTree = "<group>"; };
+		B479FBBC95D17A7BC5FBD29C /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		B9DD615D1C7CDA8A7921A8E6 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		C3FF2B23D3E7326BE506AF82 /* CurrencyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyTests.swift; sourceTree = "<group>"; };
+		CB463E1F0DDB6DA6BF7851A3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D51973FD0C30FB37B3A024A7 /* TripViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripViews.swift; sourceTree = "<group>"; };
+		D8552798E6AF8B779108453D /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		DC65B08CE29BB209BCBF0626 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E4B5690CBBC72651F223AEEC /* hinglish-diesel.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "hinglish-diesel.wav"; sourceTree = "<group>"; };
+		EDC04E1C42EFBA209208D467 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		F09FBFB606308C982C51ECCC /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F3EF833AEA12A739B936902B /* DraftCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DraftCardView.swift; sourceTree = "<group>"; };
+		FD7CCEEB1F733ACCC27FEC31 /* clips.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = clips.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0CA9B83ACBDA740FD20886FD = {
+			isa = PBXGroup;
+			children = (
+				0F6095E5C7FACC918E2C15D1 /* Shared */,
+				7DF4FC43E6D929A5A5491738 /* Zenith */,
+				703C0B537B27AAA0D011DB4B /* ZenithTests */,
+				CD0670B02FB04D81840C6AA7 /* ZenithWidget */,
+				B09EF9F6E1B8554DB3619CAE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0F6095E5C7FACC918E2C15D1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				6DF025D4BF25ECBF35A53FC3 /* WidgetBridge.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		579DD529087E49C662D3974B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E3F4190D2F43E409D4358729 /* Voice */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6C0CB18EC5FB48919E080383 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				EDC04E1C42EFBA209208D467 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		703C0B537B27AAA0D011DB4B /* ZenithTests */ = {
+			isa = PBXGroup;
+			children = (
+				C3FF2B23D3E7326BE506AF82 /* CurrencyTests.swift */,
+				37DD966AFCA48A1438F16004 /* ExpenseParserTests.swift */,
+				39D009A467189E482E119237 /* SettlementTests.swift */,
+			);
+			path = ZenithTests;
+			sourceTree = "<group>";
+		};
+		7DF4FC43E6D929A5A5491738 /* Zenith */ = {
+			isa = PBXGroup;
+			children = (
+				47C03EEA0E3AE79EAE6F404B /* Assets.xcassets */,
+				0986FB7870340FF3E2993917 /* Info.plist */,
+				A503C8D755B3FE4C32F61B81 /* Zenith.entitlements */,
+				ADC8024AA8B7FBC8CB96DCA7 /* ZenithApp.swift */,
+				6C0CB18EC5FB48919E080383 /* Models */,
+				579DD529087E49C662D3974B /* Resources */,
+				879106726C2549021771E9DA /* Services */,
+				80F59CF1B3B45A415795FC73 /* Views */,
+			);
+			path = Zenith;
+			sourceTree = "<group>";
+		};
+		80F59CF1B3B45A415795FC73 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F3EF833AEA12A739B936902B /* DraftCardView.swift */,
+				642027D5FA636396701394C1 /* HomeView.swift */,
+				89F26273ACE3320F00855F3E /* LedgerView.swift */,
+				053B7A7942FD8AEE9913A2BF /* ManualEntryView.swift */,
+				B479FBBC95D17A7BC5FBD29C /* OnboardingView.swift */,
+				5EA10C82B4C064DC2A133D7A /* RecapView.swift */,
+				D8552798E6AF8B779108453D /* RootView.swift */,
+				DC65B08CE29BB209BCBF0626 /* SettingsView.swift */,
+				F09FBFB606308C982C51ECCC /* Theme.swift */,
+				D51973FD0C30FB37B3A024A7 /* TripViews.swift */,
+				7A92EDC941FD2231424ECD51 /* VoiceSheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		879106726C2549021771E9DA /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9F92F1BEEAB644D202085578 /* Currency.swift */,
+				967DB7B4A167C733DF5E6D79 /* ExpenseParser.swift */,
+				B9DD615D1C7CDA8A7921A8E6 /* Formatters.swift */,
+				0468761078CD028495CAE850 /* LedgerMath.swift */,
+				27CA0DBC5E5757EE64416AEA /* Settlement.swift */,
+				605C5F72F408D965FB42D3DB /* SpeechEngine.swift */,
+				8DC4600F407D93A7257364E1 /* SyncAdapter.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B09EF9F6E1B8554DB3619CAE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				442D81CC67F7BEC92EA98E90 /* Zenith.app */,
+				16D5BB635F5EB6AE99F4331C /* ZenithTests.xctest */,
+				583B9D65776EAC1B7264249E /* ZenithWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CD0670B02FB04D81840C6AA7 /* ZenithWidget */ = {
+			isa = PBXGroup;
+			children = (
+				CB463E1F0DDB6DA6BF7851A3 /* Info.plist */,
+				3AD7F977FC78A9768A574AC0 /* LeftThisMonthWidget.swift */,
+				9B89BFF7266BBCE743D99536 /* ZenithWidget.entitlements */,
+			);
+			path = ZenithWidget;
+			sourceTree = "<group>";
+		};
+		E3F4190D2F43E409D4358729 /* Voice */ = {
+			isa = PBXGroup;
+			children = (
+				FD7CCEEB1F733ACCC27FEC31 /* clips.json */,
+				04A2F663EF16CC65F1B7203C /* en-diesel-cash.wav */,
+				77E35D0837097F474BB2D987 /* hi-paanch-sau.wav */,
+				E4B5690CBBC72651F223AEEC /* hinglish-diesel.wav */,
+			);
+			path = Voice;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7C65A330E8A960C1EF53E78B /* ZenithWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA43B37B0C017C3C8BFC1D8E /* Build configuration list for PBXNativeTarget "ZenithWidget" */;
+			buildPhases = (
+				14283C34D33E98F05D39C5EB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZenithWidget;
+			packageProductDependencies = (
+			);
+			productName = ZenithWidget;
+			productReference = 583B9D65776EAC1B7264249E /* ZenithWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		95BDCC334A579D0EAC9FB039 /* Zenith */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB97A5EB2B6CC34D80F847AA /* Build configuration list for PBXNativeTarget "Zenith" */;
+			buildPhases = (
+				7C6275036623F1EBCE9939E5 /* Sources */,
+				7838D1BEA581C6F8855E51A7 /* Resources */,
+				4CA26FD127C2D69337DA8119 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5F188F225C02B8E0F529702A /* PBXTargetDependency */,
+			);
+			name = Zenith;
+			packageProductDependencies = (
+			);
+			productName = Zenith;
+			productReference = 442D81CC67F7BEC92EA98E90 /* Zenith.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CB3D0F72DC0860352C9BF01D /* ZenithTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7CC40DC566ED560EEF25717 /* Build configuration list for PBXNativeTarget "ZenithTests" */;
+			buildPhases = (
+				951ECCCADB4CF36F5E85B29A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8BCD725DF7E9E7F67AFFA4B7 /* PBXTargetDependency */,
+			);
+			name = ZenithTests;
+			packageProductDependencies = (
+			);
+			productName = ZenithTests;
+			productReference = 16D5BB635F5EB6AE99F4331C /* ZenithTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		315114D9A2FF386DD930019F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					7C65A330E8A960C1EF53E78B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					95BDCC334A579D0EAC9FB039 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					CB3D0F72DC0860352C9BF01D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 874B9B3E0BA319F4772B2B30 /* Build configuration list for PBXProject "Zenith" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0CA9B83ACBDA740FD20886FD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B09EF9F6E1B8554DB3619CAE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				95BDCC334A579D0EAC9FB039 /* Zenith */,
+				CB3D0F72DC0860352C9BF01D /* ZenithTests */,
+				7C65A330E8A960C1EF53E78B /* ZenithWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7838D1BEA581C6F8855E51A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F40E4E3333CE47D33223395 /* Assets.xcassets in Resources */,
+				D4CBD42E1F9FFB4FF5087F15 /* clips.json in Resources */,
+				12EBFCD91321E6ECD035C61A /* en-diesel-cash.wav in Resources */,
+				317707032C5F333595A80EF5 /* hi-paanch-sau.wav in Resources */,
+				9E096D228B8F0311D38F8F34 /* hinglish-diesel.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		14283C34D33E98F05D39C5EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F1431D6617C367A48D123A2 /* LeftThisMonthWidget.swift in Sources */,
+				D88B874E2E519AEB5E3DD02D /* WidgetBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C6275036623F1EBCE9939E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4077D2106F620EFF15338A2 /* Currency.swift in Sources */,
+				898081F1549BDAB2B9D49310 /* DraftCardView.swift in Sources */,
+				EE32B29B3214EA2F56969E94 /* ExpenseParser.swift in Sources */,
+				07C97924247BDDEE714436AD /* Formatters.swift in Sources */,
+				9F19CED5C05818A220AA68FC /* HomeView.swift in Sources */,
+				BC36CA9C52CB8148D1833708 /* LedgerMath.swift in Sources */,
+				D2120AADD0E88B1AFAE14234 /* LedgerView.swift in Sources */,
+				2595F86D79BE8A4556CB6FA8 /* ManualEntryView.swift in Sources */,
+				3C98B07F0824299BEFEB9EA1 /* Models.swift in Sources */,
+				AD6D7A999DD9657B216E91DA /* OnboardingView.swift in Sources */,
+				729DFB43E6CD4250DE9D8129 /* RecapView.swift in Sources */,
+				59BDE6C7216CEA630EC1DCBF /* RootView.swift in Sources */,
+				0E9BAA44BC29DF1A7E26184B /* SettingsView.swift in Sources */,
+				656F4D24C3F6F97123E9E896 /* Settlement.swift in Sources */,
+				BB66B1FC37A9BF1ECAD5247E /* SpeechEngine.swift in Sources */,
+				AAFDCD27D8BED6544F734CFD /* SyncAdapter.swift in Sources */,
+				C71E65F6AD79F16D52C2FBC2 /* Theme.swift in Sources */,
+				A84C6A31A0D5EAEE0867863D /* TripViews.swift in Sources */,
+				57684C9C1F6E8B558C920EEE /* VoiceSheet.swift in Sources */,
+				2E3618A9BA5D6DB959BCB66E /* WidgetBridge.swift in Sources */,
+				2B2D324258CE6E60A27FABA5 /* ZenithApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		951ECCCADB4CF36F5E85B29A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C9EAE24E105BA377FD987852 /* CurrencyTests.swift in Sources */,
+				E190986133C12F6443155EA0 /* ExpenseParserTests.swift in Sources */,
+				3D9AF9C6BC81911C4764188F /* SettlementTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5F188F225C02B8E0F529702A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7C65A330E8A960C1EF53E78B /* ZenithWidget */;
+			targetProxy = A7BE7351F47FA2FBA8EEA1B3 /* PBXContainerItemProxy */;
+		};
+		8BCD725DF7E9E7F67AFFA4B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 95BDCC334A579D0EAC9FB039 /* Zenith */;
+			targetProxy = 8A3D1C8A0D5D00AFB70A5FD5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1A0397C5CE3BCC9EC2BB96EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ZenithWidget/ZenithWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZenithWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Zenith;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.zenith.native.widget;
+				PRODUCT_NAME = ZenithWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1AACB1BA19FF1ADE7CFCF66A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.zenith.native.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Zenith.app/Zenith";
+			};
+			name = Debug;
+		};
+		1F63B1336B612F6CBE1F3523 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		34441AB62BAF460C3127497D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Zenith/Zenith.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Zenith/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Zenith;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.zenith.native;
+				PRODUCT_NAME = Zenith;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		593A8BE15745CF2C96BED232 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Zenith/Zenith.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Zenith/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Zenith;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.zenith.native;
+				PRODUCT_NAME = Zenith;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6EDED2258D286151BCAE6F60 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.zenith.native.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Zenith.app/Zenith";
+			};
+			name = Release;
+		};
+		97F8E6ED0C32AA021732EB18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ZenithWidget/ZenithWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZenithWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Zenith;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.zenith.native.widget;
+				PRODUCT_NAME = ZenithWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F79DACB008164CEA331CC475 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		874B9B3E0BA319F4772B2B30 /* Build configuration list for PBXProject "Zenith" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F79DACB008164CEA331CC475 /* Debug */,
+				1F63B1336B612F6CBE1F3523 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AA43B37B0C017C3C8BFC1D8E /* Build configuration list for PBXNativeTarget "ZenithWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0397C5CE3BCC9EC2BB96EB /* Debug */,
+				97F8E6ED0C32AA021732EB18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B7CC40DC566ED560EEF25717 /* Build configuration list for PBXNativeTarget "ZenithTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AACB1BA19FF1ADE7CFCF66A /* Debug */,
+				6EDED2258D286151BCAE6F60 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DB97A5EB2B6CC34D80F847AA /* Build configuration list for PBXNativeTarget "Zenith" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				593A8BE15745CF2C96BED232 /* Debug */,
+				34441AB62BAF460C3127497D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 315114D9A2FF386DD930019F /* Project object */;
+}

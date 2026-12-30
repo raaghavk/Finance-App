@@ -15,7 +15,7 @@ Safari will not install from `http://localhost`. After it opens:
 3. Tap **Add to Home Screen**
 4. Confirm **Add**
 
-That icon opens like a normal iOS app: no Safari address bar, no nested fake iPhone. This is a web app on the Home Screen (PWA). A native Capacitor iOS app also lives in this repo (Simulator today; TestFlight later).
+That icon opens like a normal iOS app: no Safari address bar, no nested fake iPhone. This is a web app on the Home Screen (PWA). A Capacitor iOS wrapper also lives in this repo (Simulator today; TestFlight later). A **separate SwiftUI app** is in [`ios-native/`](ios-native/README.md) (unsigned Simulator; not the Capacitor WebView).
 
 ## Native iOS (Simulator)
 
