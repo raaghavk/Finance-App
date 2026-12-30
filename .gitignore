@@ -32,6 +32,12 @@ ios/DerivedData/
 ios/App/App.xcworkspace/xcuserdata/
 ios/App/App.xcodeproj/xcuserdata/
 ios/App/App.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Native SwiftUI app (ios-native/)
+ios-native/DerivedData/
+ios-native/*.xcodeproj/xcuserdata/
+ios-native/*.xcodeproj/project.xcworkspace/xcuserdata/
+ios-native/*.xcworkspace/xcuserdata/
 android/.gradle/
 android/build/
 android/app/build/
