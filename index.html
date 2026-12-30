@@ -39,8 +39,11 @@
       --zenith-cream: #E8EEF7;
       --zenith-safe-top: 0px;
       --zenith-safe-bottom: 0px;
-      --zenith-pad-top: calc(env(safe-area-inset-top, 0px) + 14px);
-      --zenith-pad-bottom: calc(108px + env(safe-area-inset-bottom, 0px));
+      --zenith-keyboard: 0px;
+      --zenith-inset-top: max(env(safe-area-inset-top, 0px), var(--zenith-safe-top, 0px));
+      --zenith-inset-bottom: max(env(safe-area-inset-bottom, 0px), var(--zenith-safe-bottom, 0px));
+      --zenith-pad-top: calc(var(--zenith-inset-top) + 14px);
+      --zenith-pad-bottom: calc(108px + var(--zenith-inset-bottom));
     }
 
     html {
@@ -96,6 +99,7 @@
 
   <script src="lib/ios-safe-area.js"></script>
   <script src="lib/zenith-chrome.js"></script>
+  <script src="lib/capacitor-bridge.js"></script>
   <script src="lib/theme.js"></script>
   <script src="lib/local-ledger.js"></script>
   <script type="text/babel" src="state.js"></script>

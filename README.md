@@ -10,16 +10,27 @@ Share with testers: **https://zenith-raaghavks-projects.vercel.app/invite.html**
 
 Safari will not install from `http://localhost`. After it opens:
 
-1. Tap **Share**
-2. Tap **Add to Home Screen**
-3. Confirm **Add**
-
 1. Open Zenith in **Safari**
 2. Tap **Share**
 3. Tap **Add to Home Screen**
 4. Confirm **Add**
 
-That icon opens like a normal iOS app: no Safari address bar, no nested fake iPhone. This is a web app on the Home Screen (PWA), not the App Store. A native Capacitor wrap can come later.
+That icon opens like a normal iOS app: no Safari address bar, no nested fake iPhone. This is a web app on the Home Screen (PWA). A native Capacitor iOS app also lives in this repo (Simulator today; TestFlight later).
+
+## Native iOS (Simulator)
+
+Requires macOS, Xcode, and CocoaPods. Deployment target is iOS **15.0** (needed for Xcode 27’s Simulator SDK). **No Apple Developer account** for Simulator.
+
+```bash
+npm install
+npm run ios:sim
+```
+
+That prepares the web assets, `pod install`s, builds with `xcodebuild` (`CODE_SIGNING_ALLOWED=NO`), and launches `app.zenith.finance` on the booted iPhone Simulator.
+
+Or in Xcode: `npm run cap:ios`, then open **`ios/App/App.xcworkspace`** (not the `.xcodeproj`) and Run on an iPhone Simulator.
+
+Bundle ID is `app.zenith.finance`. `DEVELOPMENT_TEAM` is empty so a Team ID can be pasted later. Full signing, icon/splash, and **what is still needed for TestFlight** (Apple Developer account, Archive, App Store Connect, unique public name) is in [docs/native-builds.md](docs/native-builds.md). **Do not submit to the App Store from this slice.**
 
 **The Home Screen icon only updates after this code is on production.** Until the customize PR is merged, Add to Home Screen still shows the older You tab (no Edit). After merge, delete the icon and Add to Home Screen again, or force-close the PWA.
 

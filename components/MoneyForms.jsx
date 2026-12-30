@@ -66,7 +66,7 @@ function MoneySheet({ title, onClose, children, footer }) {
         aria-label={title}
         style={{
           width: '100%', background: typeof ZENITH !== 'undefined' ? ZENITH.card : '#FFFFFF', borderRadius: '24px 24px 0 0',
-          padding: '16px 20px calc(18px + env(safe-area-inset-bottom, 0px))',
+          padding: '16px 20px calc(18px + var(--zenith-inset-bottom))',
           maxHeight: '88%', display: 'flex', flexDirection: 'column',
         }}
       >

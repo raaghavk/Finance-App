@@ -753,7 +753,7 @@ function ZenithApp() {
               const ty = Math.sin(rad) * dist;
               return (
                 <div key={item.label} style={{
-                  position: 'absolute', bottom: 'calc(44px + env(safe-area-inset-bottom, 0px))', left: '50%', marginLeft: -28,
+                  position: 'absolute', bottom: 'calc(44px + var(--zenith-inset-bottom))', left: '50%', marginLeft: -28,
                   width: 56, height: 56, zIndex: 50,
                   transform: fabOpen ? `translate(${tx}px,${ty}px) scale(1)` : 'translate(0,0) scale(0.4)',
                   opacity: fabOpen ? 1 : 0,
@@ -774,7 +774,7 @@ function ZenithApp() {
               <div style={{
                 position: 'absolute', bottom: 0, left: 0, right: 0, zIndex: 30,
                 minHeight: 86, display: 'flex', alignItems: 'flex-start', justifyContent: 'space-around', paddingTop: 10,
-                paddingBottom: 'calc(10px + env(safe-area-inset-bottom, 0px))',
+                paddingBottom: 'calc(10px + var(--zenith-inset-bottom))',
                 background: (typeof ZENITH !== 'undefined' && ZENITH.navBg) ? ZENITH.navBg : 'rgba(255,255,255,0.94)', backdropFilter: 'blur(24px)',
                 borderTop: '0.5px solid rgba(15,23,42,0.08)',
               }}>
@@ -796,7 +796,7 @@ function ZenithApp() {
 
             {showChrome && (
               <button type="button" aria-label={t(locale, 'addTxn')} onClick={() => { setFabOpen((o) => !o); }} style={{
-                position: 'absolute', bottom: 'calc(26px + env(safe-area-inset-bottom, 0px))', left: '50%', marginLeft: -29,
+                position: 'absolute', bottom: 'calc(26px + var(--zenith-inset-bottom))', left: '50%', marginLeft: -29,
                 width: 58, height: 58, borderRadius: 29,
                 background: fabOpen ? '#1C1C2E' : accent, border: 'none', cursor: 'pointer', zIndex: 51,
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
@@ -813,7 +813,7 @@ function ZenithApp() {
                 <div onClick={closeDrawer} style={{ position: 'absolute', inset: 0, zIndex: 60, background: 'rgba(0,0,0,0.3)', opacity: drawerVisible ? 1 : 0, transition: 'opacity 0.3s' }} />
                 <div style={{
                   position: 'absolute', bottom: 0, left: 0, right: 0, zIndex: 61,
-                  background: '#FFFFFF', borderRadius: '28px 28px 0 0', padding: '0 24px 40px',
+                  background: '#FFFFFF', borderRadius: '28px 28px 0 0', padding: '0 24px calc(24px + var(--zenith-inset-bottom))',
                   transform: drawerVisible ? 'translateY(0)' : 'translateY(100%)',
                   transition: 'transform 0.4s cubic-bezier(0.4,0,0.2,1)',
                 }}>
