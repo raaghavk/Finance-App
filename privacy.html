@@ -33,7 +33,7 @@
       <li>We do not sell or share your spend data.</li>
     </ul>
     <h2>Optional features</h2>
-    <p>Voice parse and receipt OCR only run if those API keys are configured on the server. If you use them, the utterance or image is sent to that provider to return a draft expense, then discarded from our side. You can always type an expense instead.</p>
+    <p>Voice expense entry uses Telegram TinyASR on this device. The language pack (~32 MB) downloads once and is cached locally. Audio from the microphone is not sent to a server for that path. If on-device speech cannot run, an optional Sarvam key may transcribe instead. Receipt OCR only runs if a Cloud Vision key is configured; the image is then sent to that provider and discarded on our side. You can always type an expense instead.</p>
     <p>Zenith Pro, if unlocked, is stored as a flag on this device until App Store billing exists.</p>
     <h2>Your controls</h2>
     <p>On You, you can export CSV, download a JSON backup, restore a backup, or clear all data. Clearing data cannot be undone.</p>

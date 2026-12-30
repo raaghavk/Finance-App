@@ -1,0 +1,23 @@
+[
+  {
+    "id": "en-diesel-cash",
+    "file": "assets/voice/en-diesel-cash.wav",
+    "lang": "en",
+    "label": "English: 500 rupees diesel, cash",
+    "expect": "500 rupees diesel, cash"
+  },
+  {
+    "id": "hi-paanch-sau",
+    "file": "assets/voice/hi-paanch-sau.wav",
+    "lang": "hi",
+    "label": "Hindi: paanch sau diesel cash",
+    "expect": "पाँच सौ का डीजल कैश में"
+  },
+  {
+    "id": "hinglish-diesel",
+    "file": "assets/voice/hinglish-diesel.wav",
+    "lang": "hi",
+    "label": "Hinglish: paanch sau ka diesel cash mein",
+    "expect": "paanch sau ka diesel cash mein"
+  }
+]

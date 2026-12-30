@@ -712,9 +712,11 @@ function ZenithApp() {
                 {screen === 'voiceEntry' && (
                   <VoiceEntryScreen
                     locale={locale}
+                    store={store}
                     onClose={() => setScreen(activeTab)}
                     onManual={() => { setEditTx(null); setScreen('addExpense'); }}
                     onDraft={(draft) => { setEditTx(draft); setScreen('addExpense'); }}
+                    onSave={saveTxn}
                   />
                 )}
               </div>
