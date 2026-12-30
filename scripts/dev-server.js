@@ -50,6 +50,8 @@ const TYPES = {
   '.webp': 'image/webp',
   '.webmanifest': 'application/manifest+json; charset=utf-8',
   '.ts': 'text/plain; charset=utf-8',
+  '.wasm': 'application/wasm',
+  '.wav': 'audio/wav',
 };
 
 function safePath(urlPath) {

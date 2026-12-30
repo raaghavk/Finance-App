@@ -136,6 +136,16 @@ Native mode is the default (`html[data-zenith-chrome="native"]`):
 
 The fake iPhone frame never shows in Capacitor.
 
+## Voice (on-device TinyASR)
+
+The Simulator app transcribes expense dictation **on the device** with [Telegram TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) (Apache 2.0, WASM). Audio is not sent to a server. Sarvam remains an optional fallback if WASM cannot run.
+
+- `NSMicrophoneUsageDescription` is set in `ios/App/App/Info.plist`
+- WASM runtime is vendored (`vendor/tinyasr/tinyasr.wasm`, ~0.9 MB)
+- Language packs (~32 MB gzipped Hindi `hi-mr-ur.tzf.gz` and English `en-ru-uk.tzf.gz`) download from Hugging Face on first mic/clip use and cache in Cache Storage
+- iOS Simulator often has no usable mic: Voice shows **Simulator test clips** (English / Hindi / Hinglish 16 kHz WAV) plus a type-in parser
+- TinyASR needs WKWebView WASM SIMD (iOS **16.4+**). This project’s Simulator SDK is far newer; iOS 15 devices fall back to type-in / Sarvam
+
 ## Android (scaffold only)
 
 `android/` is the Capacitor Android project from the earlier scaffold. This slice does not claim an emulator run. `npx cap open android` is the later path.

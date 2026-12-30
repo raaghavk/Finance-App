@@ -60,10 +60,13 @@ function AddExpenseScreen({ store, onClose, onSave, initial, onQuickAddAccount, 
       amount: amt,
       note: note.trim(),
       merchant,
+      payee: (initial && initial.payee) || merchant,
       categoryId: selectedCat || 'other',
       accountId,
       method,
       date,
+      kind: (initial && initial.kind) || 'Everyday',
+      location: (initial && initial.location) || '',
       receiptPhoto: receiptPhoto || undefined,
     });
   };

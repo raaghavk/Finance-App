@@ -19,7 +19,7 @@ const FILES = [
   'manifest.webmanifest',
 ];
 
-const DIRS = ['components', 'lib', 'icons'];
+const DIRS = ['components', 'lib', 'icons', 'vendor', 'assets'];
 const SKIP_DIR_NAMES = new Set(['server']);
 
 function copyFile(src, dst) {
@@ -53,10 +53,29 @@ for (const dir of DIRS) {
   copyDir(src, path.join(dest, dir));
 }
 
+const modelDest = path.join(dest, 'vendor', 'tinyasr', 'models');
+const modelSrcs = [
+  path.join(root, 'vendor', 'tinyasr', 'models'),
+  '/tmp/tinyasr-models',
+];
+const wanted = ['hi-mr-ur.tzf.gz', 'en-ru-uk.tzf.gz', 'silero_vad.onnx.gz'];
+wanted.forEach((name) => {
+  const already = path.join(modelDest, name);
+  if (fs.existsSync(already)) return;
+  for (var i = 0; i < modelSrcs.length; i++) {
+    const src = path.join(modelSrcs[i], name);
+    if (fs.existsSync(src)) {
+      copyFile(src, already);
+      break;
+    }
+  }
+});
+
 const index = fs.readFileSync(path.join(dest, 'index.html'), 'utf8');
 if (!index.includes('capacitor-bridge.js')) {
   throw new Error('www/index.html must load lib/capacitor-bridge.js');
 }
 
-console.log('prepared Capacitor webDir:', dest);
+const bundled = wanted.filter((n) => fs.existsSync(path.join(modelDest, n)));
+console.log('prepared Capacitor webDir:', dest, bundled.length ? ('asr packs: ' + bundled.join(', ')) : '(asr packs download at runtime)');
 module.exports = { dest, FILES, DIRS };

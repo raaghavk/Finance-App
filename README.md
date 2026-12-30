@@ -62,7 +62,7 @@ Static files plus optional `/api/*` functions. `vercel.json` is in the repo so H
 - **Home** — spent this month, a Travel card (opens Travel Mode), health score, wallets, budgets, goals peek
 - **Activity** — local ledger with search and date range
 - **Plan** — Travel first, then budgets, recurring bills, savings goals, insights. One free demo trip; full travel is Zenith Pro. Travel includes a custom FX rate, packing kit, tips, and optional posting into a home wallet.
-- **+** — Voice, Scan, or Manual (voice/OCR only if those keys are set; you can always type)
+- **+** — Voice, Scan, or Manual. Voice transcribes on-device with Telegram TinyASR (Hindi + English packs, ~32 MB, cached after first use). Sarvam is an optional fallback. OCR still needs a Vision key; you can always type.
 - **You** — **Edit** (top-right), accounts, categories, dark mode, PIN lock, JSON backup, Zenith Pro
 
 ## Tests
@@ -137,7 +137,7 @@ Database: [Budgets](https://app.notion.com/p/301bb78c3c094fb1aee38bcb57f7beb0) (
 
 ### Environment variables (optional)
 
-Copy `.env.example` only if you want live Notion, Sarvam voice, or Vision OCR.
+Copy `.env.example` only if you want live Notion, optional Sarvam voice fallback, or Vision OCR. Voice dictation is on-device (TinyASR) and does not need a key.
 
 | Variable | Required | Description |
 | --- | --- | --- |
@@ -149,7 +149,7 @@ Copy `.env.example` only if you want live Notion, Sarvam voice, or Vision OCR.
 | `NOTION_BUDGETS_DATA_SOURCE_ID` | no | Defaults to `3f8d31df-d13d-49a2-a9ac-f5b8489f737f` |
 | `NOTION_BUDGETS_DATABASE_ID` | no | Defaults to `301bb78c3c094fb1aee38bcb57f7beb0` |
 | `NOTION_EXPENSES_USE_MOCK` / `NOTION_USE_MOCK` | no | Set to `1` to force the Notion snapshot seed even when a token is present |
-| `SARVAM_API_KEY` | no | Sarvam Saaras STT. If unset, log expenses manually. |
+| `SARVAM_API_KEY` | no | Optional Sarvam Saaras fallback if TinyASR WASM cannot run. Voice is on-device by default. |
 | `GOOGLE_CLOUD_VISION_API_KEY` | no | Cloud Vision OCR. If unset, you can still attach a photo locally. |
 
 Tokens stay on the server. The Home Screen app does not need them.

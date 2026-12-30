@@ -1,0 +1,10 @@
+TinyASR
+https://github.com/dkaraush/tinyasr
+https://huggingface.co/TelegramMessenger/TinyASR
+
+Copyright contributors to tinyasr.
+Licensed under the Apache License, Version 2.0.
+
+Quantized models are downloaded at runtime from Hugging Face
+(TelegramMessenger/TinyASR) and cached on device. Voice activity
+detection uses Silero VAD (MIT).
