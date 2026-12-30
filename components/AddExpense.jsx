@@ -280,7 +280,7 @@ function AddExpenseScreen({ store, onClose, onSave, initial, onQuickAddAccount, 
         ))}
       </div>
 
-      <div style={{ flexShrink: 0, padding: '6px 16px calc(12px + env(safe-area-inset-bottom, 0px))' }}>
+      <div style={{ flexShrink: 0, padding: '6px 16px calc(12px + var(--zenith-inset-bottom))' }}>
         {!selectedCat && type !== 'transfer' && amt > 0 && (
           <p style={{ textAlign: 'center', fontFamily: 'Inter, sans-serif', fontSize: 13, color: '#FF3B30', marginBottom: 8 }}>{t(locale, 'pickCategory')}</p>
         )}

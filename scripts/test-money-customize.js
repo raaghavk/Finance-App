@@ -145,4 +145,14 @@ assert.strictEqual(applied.top, 59);
 assert.strictEqual(props['--zenith-safe-top'], '59px');
 assert.strictEqual(props['--zenith-pad-top'], '73px');
 
+const capPad = zenithSafeAreaFallback({
+  location: { search: '', protocol: 'capacitor:' },
+  navigator: { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)' },
+  Capacitor: { isNativePlatform: () => true },
+  screen: { width: 393, height: 852 },
+});
+assert.strictEqual(capPad.standalone, true);
+assert.strictEqual(capPad.top, 47);
+assert.strictEqual(capPad.bottom, 34);
+
 console.log('custom accounts, categories, account budgets, add layout, iPhone safe area ok');

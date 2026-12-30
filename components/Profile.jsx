@@ -4,10 +4,12 @@ function ProfileScreen({ store, onSetLocale, onReset, onNavigate, onExport, onSa
   const locale = store.user.locale || 'en';
   const [editing, setEditing] = React.useState(false);
   const [sheet, setSheet] = React.useState(null);
-  const standalone = typeof window !== 'undefined' && (
+  const nativeShell = (typeof zenithIsNativeShell === 'function' && zenithIsNativeShell())
+    || (typeof zenithIsCapacitor === 'function' && zenithIsCapacitor());
+  const standalone = nativeShell || (typeof window !== 'undefined' && (
     (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches)
     || window.navigator.standalone === true
-  );
+  ));
   const daysTracking = (() => {
     if (!store.startedAt) return 1;
     const a = new Date(store.startedAt + 'T12:00:00');
